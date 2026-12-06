@@ -1,0 +1,56 @@
+178 jobs, 0 already done, running 178
+  25/178  7s
+  50/178  13s
+  75/178  23s
+  100/178  30s
+  125/178  32s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/repo/age_study/collect_calls.py", line 401, in <module>
+    main()
+  File "/workspace/repo/age_study/collect_calls.py", line 373, in main
+    execute(jobs, snaps, args.out, worker, args.base_url, args.workers)
+  File "/workspace/repo/age_study/collect_calls.py", line 183, in execute
+    raise failure
+  File "/workspace/repo/age_study/collect_calls.py", line 172, in execute
+    rec = fut.result()
+          ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/age_study/collect_calls.py", line 326, in run_worksheet_job
+    return dict(job, **runtime.worksheet(job["prompt"], job["variant"], job["seed"],
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/dtf/runtime.py", line 177, in worksheet
+    result, hit = self.cache.remember("worksheet-result-v1", initial, generate,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/dtf/runtime.py", line 52, in remember
+    reply = produce()
+            ^^^^^^^^^
+  File "/workspace/repo/dtf/runtime.py", line 174, in generate
+    record = generate_variant(prompt, variant, seed, send, tok=tok)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/age_study/collect_calls.py", line 294, in generate_variant
+    retry = chat_call(retry_prompt, False, WORKSHEET_MAX_TOKENS)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/age_study/collect_calls.py", line 226, in chat_call
+    return call("/chat/completions", dict(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/age_study/collect_calls.py", line 221, in call
+    response, error, latency = send(route, payload)
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/dtf/runtime.py", line 166, in send
+    response, error, latency, hit = self.send(route, payload, "worksheet", transport)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/dtf/runtime.py", line 154, in send
+    result, hit = self.cache.remember(route, payload, request,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/dtf/runtime.py", line 55, in remember
+    db.execute("INSERT OR IGNORE INTO answers VALUES (?, ?)", (key, json.dumps(reply)))
+sqlite3.OperationalError: database is locked
