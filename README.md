@@ -252,6 +252,21 @@ for the board the player is forecast to face after thinking. Run
 and `python -m unittest -v anticipate.tests.test_planner` for unit tests.
 The checker writes per-case records under `anticipate/results/`.
 
+[Freeway timing experiment](anticipate/run_experiment.py) compares reflex,
+search, and model timing using the same saved starts and logical token clock.
+The hypothesis is that hazard-triggered planning improves height gain or
+crossing outcomes under delay. Run the CPU-only pilot with
+`python -m anticipate.run_experiment --fake --pilot` and the clock and
+resume tests with `python -m unittest -v anticipate.tests.test_experiment`.
+Dev seeds 0–1 are for the pilot and prompt-variant choice (`check_planner`);
+seeds 2–7 (E and H, 12 games) are the held-out test. Frozen starts are saved
+states where the reflex path hits a trap (100 for the final, spread evenly
+across games). The final grid is one prompt variant, budgets 1,000 and 2,000,
+speeds 1,000 and 250, frozen (10 turns) and live (up to 100 turns) modes.
+`--count` prints the case count and a generated-token upper bound (~28M).
+On the pod: `bash anticipate/run_all.sh HTTPS_REPO BRANCH RUN_DIR MAX_HOURS VARIANT`
+with `GITHUB_TOKEN` exported; it publishes results and never stops the pod.
+
 Stage A development inputs: `freeway_observations.py` previews six equivalent
 observable representations; `test_freeway_observations.py` checks them. See
 [Stage A protocol and commands](docs/stage-a.md). No model experiment has run.

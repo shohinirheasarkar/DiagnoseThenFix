@@ -22,7 +22,7 @@ from anticipate.forecast import danger_map
 from anticipate.reflex import reflex_move, reflex_path
 
 SEED = 7
-DEV_SEEDS = range(8)
+DEV_SEEDS = range(2)  # dev seeds only; seeds 2-7 are the held-out test games
 FORCE_PLAN = "\n\nTime is up. Write the plan now.\n</think>\n\n"
 RESULTS = Path(__file__).resolve().parent / "results"
 
