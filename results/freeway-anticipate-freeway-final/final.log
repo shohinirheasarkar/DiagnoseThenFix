@@ -1,0 +1,22 @@
+/usr/local/lib/python3.12/dist-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+pygame 2.6.1 (SDL 2.28.4, Python 3.12.3)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+Finished: 2016 (resumed: 0); failed attempts: 0
+Condition        Frozen  Mean gain  Live  Goals  Goal turns  Max height  Crashes    Calls     Tokens
+anticipatory        400       0.15    48  40/48       17.68        8.21      508      802     607780
+code_planner        200       2.16    24  24/24       15.75        9.00       66        0          0
+fixed_budget        400      -0.24    48  16/48       20.38        6.21     1254     8204    5525112
+full_thinking       200       0.47    24  12/24       13.58        7.33      410      809    4866610
+instant             200      -1.66    24   0/24           -        2.33     2162     4400       8800
+reflex_only         200       0.74    24  12/24       11.50        7.33      394        0          0
+time_window         200      -1.49    24   3/24       28.33        3.75     1930     8369    2472836
+Finished: 2016 (resumed: 2016); failed attempts: 0
+Condition        Frozen  Mean gain  Live  Goals  Goal turns  Max height  Crashes    Calls     Tokens
+anticipatory        400       0.15    48  40/48       17.68        8.21      508      802     607780
+code_planner        200       2.16    24  24/24       15.75        9.00       66        0          0
+fixed_budget        400      -0.24    48  16/48       20.38        6.21     1254     8204    5525112
+full_thinking       200       0.47    24  12/24       13.58        7.33      410      809    4866610
+instant             200      -1.66    24   0/24           -        2.33     2162     4400       8800
+reflex_only         200       0.74    24  12/24       11.50        7.33      394        0          0
+time_window         200      -1.49    24   3/24       28.33        3.75     1930     8369    2472836
