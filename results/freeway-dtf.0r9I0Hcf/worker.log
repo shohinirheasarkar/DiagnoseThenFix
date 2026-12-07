@@ -1,0 +1,62 @@
+178 jobs, 0 already done, running 178
+  25/178  7s
+  50/178  10s
+  75/178  11s
+  100/178  14s
+  125/178  14s
+  150/178  15s
+  175/178  19s
+  178/178  19s
+178 jobs, 0 already done, running 178
+  25/178  18s
+  50/178  22s
+  75/178  29s
+  100/178  34s
+  125/178  38s
+  150/178  41s
+  175/178  50s
+  178/178  53s
+178 jobs, 0 already done, running 178
+  25/178  77s
+  50/178  98s
+  75/178  126s
+  100/178  165s
+  125/178  203s
+  150/178  231s
+  175/178  273s
+  178/178  293s
+178 jobs, 0 already done, running 178
+  25/178  97s
+  50/178  150s
+  75/178  178s
+  100/178  223s
+  125/178  277s
+  150/178  304s
+  175/178  345s
+  178/178  386s
+178 jobs, 0 already done, running 178
+  25/178  75s
+  50/178  79s
+  75/178  111s
+  100/178  136s
+  125/178  152s
+  150/178  175s
+  175/178  194s
+  178/178  195s
+178 jobs, 0 already done, running 178
+  25/178  96s
+  50/178  102s
+  75/178  149s
+  100/178  186s
+  125/178  201s
+  150/178  235s
+  175/178  254s
+  178/178  260s
+/usr/local/lib/python3.12/dist-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+pygame 2.6.1 (SDL 2.28.4, Python 3.12.3)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+/usr/local/lib/python3.12/dist-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+pygame 2.6.1 (SDL 2.28.4, Python 3.12.3)
+Hello from the pygame community. https://www.pygame.org/contribute.html
